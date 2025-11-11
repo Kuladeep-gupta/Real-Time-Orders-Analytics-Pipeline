@@ -111,5 +111,5 @@ tail -f publisher.log
 ![Tableau Dashboard](Images/Tableau_Visualization.png)
 
 ## Author
-Mohan Vamsi Krishna Yanamadala  
+Chimakurthy Kuladeep  
 Binghamton University  
